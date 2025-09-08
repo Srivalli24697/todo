@@ -1,0 +1,19 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  max-width: 600px;
+  margin: auto;
+}
+
+.list-group-item {
+  cursor: pointer;
+  user-select: none;
+}
+.completed {
+  text-decoration: line-through;
+  color:green;
+}
